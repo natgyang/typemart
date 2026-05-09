@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypeMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="header-icon">🛍️</div>
+      <h2>TypeMart</h2>
+      <p class="subtitle">Your online shop</p>
+    </div>
+    <div class="divider"></div>
+
+    <label for="product-select">Choose a product</label>
+    <select id="product-select">
+      <option value="fanny pack">Fanny Pack — $30</option>
+      <option value="beanie">Beanie — $15</option>
+      <option value="tote bag">Tote Bag — $20</option>
+      <option value="shirt">Shirt — $20</option>
+      <option value="hoodie">Hoodie — $43</option>
+    </select>
+
+    <label for="address-input">Shipping address</label>
+    <input type="text" id="address-input" placeholder="e.g. 575 Broadway, New York City, New York" value="575 Broadway, New York City, New York">
+
+    <button onclick="generateReceipt()">Generate Receipt</button>
+
+    <div class="preorder-notice" id="preorder-notice">
+      📦 We will send you a message when your product is on its way!
+    </div>
+
+    <div class="result" id="result">
+      <div class="result-label">🧾 Your Receipt</div>
+      <div class="receipt-rows" id="receipt-rows"></div>
+      <div class="receipt-total" id="receipt-total"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
